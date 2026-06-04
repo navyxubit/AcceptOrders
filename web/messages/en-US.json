@@ -1,0 +1,475 @@
+{
+  "common": {
+    "siteName": "AcceptOrders",
+    "tagline": "Global Talent, On Demand",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "search": "Search",
+    "viewAll": "View all",
+    "previous": "Previous",
+    "next": "Next",
+    "noResults": "No results found",
+    "required": "Required"
+  },
+  "nav": {
+    "findTasks": "Find Tasks",
+    "findFreelancers": "Find Freelancers",
+    "howItWorks": "How It Works",
+    "search": "Search",
+    "logIn": "Log In",
+    "signUp": "Sign Up",
+    "dashboard": "Dashboard",
+    "messages": "Messages",
+    "settings": "Settings",
+    "logout": "Log Out"
+  },
+  "footer": {
+    "description": "Global talent, on demand. Cross-border freelancing marketplace with secure Escrow payments.",
+    "platform": "Platform",
+    "resources": "Resources",
+    "legal": "Legal",
+    "helpCenter": "Help Center",
+    "blog": "Blog",
+    "apiDocs": "API Docs",
+    "community": "Community",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy",
+    "cookies": "Cookie Policy",
+    "gdpr": "GDPR",
+    "copyright": "© {year} AcceptOrders. All rights reserved."
+  },
+  "home": {
+    "hero": {
+      "title": "Find Global Talent",
+      "subtitle": "for Any Task",
+      "description": "Connect with skilled freelancers worldwide. Secure Escrow payments, 10 categories, 3 flexible task modes.",
+      "searchPlaceholder": "Try \"logo design\" or \"mobile app development\"...",
+      "popular": "Popular:",
+      "stats": {
+        "freelancers": "Freelancers",
+        "employers": "Employers",
+        "gmv": "Monthly GMV",
+        "satisfaction": "Satisfaction"
+      }
+    },
+    "categories": {
+      "title": "Explore 10 Categories",
+      "subtitle": "From design to AI — find the right talent for every project"
+    },
+    "featuredTasks": {
+      "title": "Featured Tasks",
+      "subtitle": "High-value projects waiting for the right talent"
+    },
+    "howItWorks": {
+      "title": "How Escrow Protects You",
+      "subtitle": "Secure transactions in 4 simple steps"
+    },
+    "trust": {
+      "title": "Built on Trust & Security",
+      "subtitle": "Your funds and data are protected at every step"
+    },
+    "cta": {
+      "title": "Ready to Get Started?",
+      "subtitle": "Join 50,000+ freelancers and 10,000+ employers on the world's most trusted cross-border marketplace.",
+      "freelancer": "Start Freelancing",
+      "employer": "Post a Task"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Welcome back",
+      "subtitle": "Log in to your AcceptOrders account",
+      "emailLabel": "Email address",
+      "emailPlaceholder": "you@example.com",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "Enter your password",
+      "forgotPassword": "Forgot password?",
+      "rememberMe": "Remember me",
+      "use2FA": "Use 2FA code →",
+      "submit": "Log In",
+      "noAccount": "Don't have an account?",
+      "signUp": "Sign up free",
+      "orContinueWith": "or continue with email",
+      "securityNote": "Secured with TLS 1.3 encryption. We never share your credentials."
+    },
+    "register": {
+      "title": "Create your account",
+      "subtitle": "Join 50,000+ freelancers and 10,000+ employers worldwide",
+      "step1": "Step 1 — Choose your role",
+      "step2": "Step 2 — Create your account",
+      "freelancer": {
+        "title": "I'm a Freelancer",
+        "subtitle": "Find work & earn",
+        "desc": "Browse tasks, submit bids, and get paid securely through Escrow.",
+        "benefit1": "Access 10+ categories of tasks",
+        "benefit2": "Escrow payment protection",
+        "benefit3": "Build reputation & level up"
+      },
+      "employer": {
+        "title": "I'm an Employer",
+        "subtitle": "Hire talent & get things done",
+        "desc": "Post tasks, receive bids, and hire skilled freelancers worldwide.",
+        "benefit1": "50,000+ skilled freelancers",
+        "benefit2": "Milestone-based Escrow release",
+        "benefit3": "Free to post — no employer fees"
+      },
+      "emailLabel": "Email address",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "Create a strong password",
+      "confirmLabel": "Confirm password",
+      "confirmPlaceholder": "Re-enter your password",
+      "passwordMismatch": "Passwords do not match",
+      "passwordRule1": "At least 8 characters",
+      "passwordRule2": "One uppercase letter",
+      "passwordRule3": "One lowercase letter",
+      "passwordRule4": "One number",
+      "agreeTerms": "I agree to the Terms of Service, Privacy Policy, and Cookie Policy.",
+      "submitEmployer": "Create Employer Account",
+      "submitFreelancer": "Create Freelancer Account",
+      "haveAccount": "Already have an account?",
+      "logIn": "Log in",
+      "orSignUpWith": "or sign up with email"
+    }
+  },
+  "tasks": {
+    "title": "Find Tasks",
+    "subtitle": "{count} open tasks across 10 categories",
+    "searchPlaceholder": "Search tasks...",
+    "sort": {
+      "newest": "Newest First",
+      "highestBudget": "Highest Budget",
+      "mostBids": "Most Bids",
+      "endingSoon": "Ending Soon"
+    },
+    "filters": "Filters",
+    "categories": "Categories",
+    "budgetRange": "Budget Range",
+    "taskType": "Task Type",
+    "open": "Open",
+    "inProgress": "In Progress",
+    "completed": "Completed",
+    "bids": "bids",
+    "budget": "Budget",
+    "deadline": "Deadline",
+    "backToTasks": "Back to tasks",
+    "taskDetails": "Task Details",
+    "aboutEmployer": "About the Employer",
+    "memberSince": "Member since {year}",
+    "tasksPosted": "Tasks posted",
+    "hireRate": "Hire rate",
+    "escrowStatus": "Escrow Status",
+    "bidsSection": "Bids ({count})",
+    "selectBid": "Select This Bid",
+    "placeBid": "Place a Bid — ¥{deposit} deposit",
+    "depositNote": "{percent}% bid deposit (¥{amount}) will be frozen until bid is accepted or lost"
+  },
+  "freelancers": {
+    "title": "Find Freelancers",
+    "subtitle": "{count} talented freelancers across 15+ skills",
+    "searchPlaceholder": "Search freelancers...",
+    "skills": "Skills",
+    "level": "Freelancer Level",
+    "hourlyRate": "Hourly Rate",
+    "availability": "Availability",
+    "availableNow": "Available now",
+    "available": "Available",
+    "busy": "Busy",
+    "tasks": "tasks",
+    "backToFreelancers": "Back to freelancers",
+    "contact": "Contact {name}",
+    "invite": "Invite to a Task",
+    "portfolio": "Portfolio",
+    "reviews": "Reviews ({count})",
+    "guarantees": "Three Guarantees",
+    "responseTime": "Response Time",
+    "lastActive": "Last Active",
+    "closeRate": "Close Rate",
+    "onTimeDelivery": "On-Time Delivery",
+    "repeatHireRate": "Repeat Hire Rate"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcomeBack": "Welcome back, {name}",
+    "freelancerView": "Freelancer View",
+    "employerView": "Employer View",
+    "postTask": "Post a New Task",
+    "browseTasks": "Browse & Bid on Tasks",
+    "myTasks": "My Tasks",
+    "myBids": "My Bids",
+    "quickActions": "Quick Actions",
+    "reviewBids": "Review Bids",
+    "paymentHistory": "Payment History",
+    "manageGuarantees": "Manage Guarantees",
+    "withdrawEarnings": "Withdraw Earnings",
+    "membership": "Membership & Level",
+    "notifications": "Notifications",
+    "stats": {
+      "activeTasks": "Active Tasks",
+      "totalSpent": "Total Spent",
+      "hiresMade": "Hires Made",
+      "avgRating": "Avg Rating",
+      "activeBids": "Active Bids",
+      "earnings": "Earnings",
+      "completed": "Completed",
+      "rating": "Rating"
+    },
+    "bidStatus": {
+      "pending": "Pending",
+      "accepted": "Accepted",
+      "rejected": "Not Selected"
+    }
+  },
+  "howItWorks": {
+    "hero": {
+      "title": "How Escrow Protects",
+      "subtitle": "Every Transaction",
+      "description": "Secure, transparent, and fair — our 4-step Escrow process ensures both employers and freelancers trade with confidence."
+    },
+    "forEmployers": "For Employers",
+    "sectionTitle": "Post, Fund, Review, Release",
+    "step1": {
+      "title": "Post a Task",
+      "for": "for Employers",
+      "desc": "Describe your project requirements, set a budget and deadline. Choose from 10 categories.",
+      "details": [
+        "Pick a category and subcategory that best fits your job",
+        "Choose between Bid, Fixed Price, or Hourly mode",
+        "Set a fair budget — our AI suggests pricing based on similar tasks",
+        "Attach reference files, sketches, or examples to clarify expectations"
+      ]
+    },
+    "step2": {
+      "title": "Receive & Select Bids",
+      "for": "for Employers",
+      "desc": "Skilled freelancers from around the world submit proposals. Compare experience, ratings, portfolios, and prices.",
+      "details": [
+        "Review freelancer profiles: level, credit score, completed tasks",
+        "Compare bids side-by-side with our comparison tool",
+        "Chat with freelancers via built-in IM to clarify scope",
+        "Select the best bid — freelancer pays a small bid deposit for commitment"
+      ]
+    },
+    "step3": {
+      "title": "Fund Escrow",
+      "for": "for Employers",
+      "desc": "Deposit the full task amount into our secure Escrow system. Funds are locked until you approve the work.",
+      "details": [
+        "Your payment is held in a segregated account (not platform operating funds)",
+        "Use our default 4321 milestone release or customize your own split",
+        "Freelancer begins work only after Escrow is confirmed",
+        "Track release progress with our visual Escrow dashboard"
+      ]
+    },
+    "step4": {
+      "title": "Review & Release",
+      "for": "for Employers",
+      "desc": "Inspect the delivered work. Approve to release funds, or request revisions. Arbitration mediates disputes fairly.",
+      "details": [
+        "Automatic payment release after acceptance deadline",
+        "Partial releases per milestone — pay as work is delivered",
+        "Dispute resolution within 5 business days with evidence-based review",
+        "Rate your freelancer — ratings build trust for the whole community"
+      ]
+    },
+    "forFreelancers": "For Freelancers",
+    "freelancerTitle": "Find Work, Get Paid, Grow Your Career",
+    "freelancerSubtitle": "AcceptOrders is built to help freelancers succeed — from secure payments to reputation building.",
+    "browse": "Browse & Bid",
+    "browseDesc": "Search tasks by category, budget, or keywords. Place bids with your price, timeline, and proposal description.",
+    "escrow": "Escrow Protection",
+    "escrowDesc": "Employer funds are locked in Escrow before work begins. You get paid for every approved milestone — guaranteed.",
+    "payout": "Fast Payouts",
+    "payoutDesc": "Once the employer approves a milestone, funds move to your available balance instantly. Withdraw to bank, Alipay, or PayPal.",
+    "reputation": "Build Reputation",
+    "reputationDesc": "Complete tasks, earn 5-star reviews, level up from 0 to 9 with increasing benefits and visibility.",
+    "escrowFlow": "Escrow Flow at a Glance",
+    "escrowFlowSubtitle": "Every payment follows this secure path",
+    "employer": "Employer",
+    "fundsEscrow": "Funds Escrow",
+    "deposit": "Deposit",
+    "escrow": "Escrow",
+    "fundsHeld": "Funds Held",
+    "milestone": "Milestone",
+    "freelancer": "Freelancer",
+    "getsPaid": "Gets Paid",
+    "avgHoldTime": "Average Hold Time",
+    "avgHoldTimeDesc": "Funds typically released within 10 days of deposit",
+    "disputeRate": "Dispute Rate",
+    "disputeRateDesc": "Only 3% of Escrow transactions enter arbitration",
+    "resolutionTime": "Resolution Time",
+    "resolutionTimeDesc": "Arbitration resolved within 5 business days",
+    "faq": "Frequently Asked Questions",
+    "faq1": {
+      "q": "What happens if the freelancer doesn't deliver?",
+      "a": "Your funds remain safely in Escrow. You can cancel the task and receive a full refund, or file a dispute for our arbitration team to review."
+    },
+    "faq2": {
+      "q": "Are there any fees for employers?",
+      "a": "No. Employers never pay platform fees. The platform earns revenue from freelancer commissions."
+    },
+    "faq3": {
+      "q": "How does the 4321 Escrow release pattern work?",
+      "a": "By default, funds are released in 4 stages: 40% after initial draft, 30% after revision, 20% after final delivery, and 10% after a 3-day acceptance window."
+    },
+    "faq4": {
+      "q": "What currencies and payment methods are supported?",
+      "a": "Currently CNY (¥) for domestic transactions and USD ($) for international orders. We support Alipay, WeChat Pay, PayPal, and bank transfers."
+    },
+    "faq5": {
+      "q": "How are disputes resolved?",
+      "a": "Both parties submit evidence. An independent arbitrator reviews the case within 5 business days. The decision is binding."
+    },
+    "cta": {
+      "title": "Ready to Get Started?",
+      "subtitle": "Join 50,000+ freelancers and 10,000+ employers on the world's most trusted cross-border marketplace.",
+      "freelancer": "Start Freelancing",
+      "employer": "Post a Task"
+    }
+  },
+  "taskNew": {
+    "title": "Post a New Task",
+    "subtitle": "Describe your project and get bids from talented freelancers",
+    "step1": "Basic Info",
+    "step2": "Requirements",
+    "step3": "Budget & Timeline",
+    "step4": "Review & Publish",
+    "titleLabel": "Task Title",
+    "titlePlaceholder": "e.g. Modern e-commerce logo design with brand guidelines",
+    "categoryLabel": "Category",
+    "subcategoryLabel": "Subcategory",
+    "orderTypeLabel": "Order Type",
+    "orderTypeNote": "Domestic tasks are visible to China-based users only; International tasks are visible globally.",
+    "descriptionLabel": "Task Description",
+    "descriptionPlaceholder": "Describe your project in detail...",
+    "skillsLabel": "Required Skills",
+    "tagsLabel": "Tags",
+    "tagsPlaceholder": "Type a tag and press Enter",
+    "ndaLabel": "Require NDA",
+    "ndaDesc": "Freelancers must sign a Non-Disclosure Agreement before viewing full details.",
+    "modeLabel": "Task Mode",
+    "budgetLabel": "Budget (¥)",
+    "budgetPlaceholder": "1000",
+    "deadlineLabel": "Delivery Deadline (days)",
+    "deadlinePlaceholder": "14",
+    "releasePatternLabel": "Escrow Release Pattern",
+    "customStages": "Custom Stages",
+    "stageLabel": "Stage {n}",
+    "requiredLevelLabel": "Minimum Freelancer Level",
+    "publish": "Publish Task — Free",
+    "domestic": "Domestic",
+    "international": "International",
+    "bidMode": "Bid Mode — freelancers compete by bidding",
+    "fixedPriceMode": "Fixed Price — per-item pricing for batch tasks",
+    "hourlyMode": "Hourly / Project — for ongoing or complex work"
+  },
+  "bid": {
+    "title": "Place Your Bid",
+    "backToTask": "Back to task",
+    "amountLabel": "Your Bid Amount (¥)",
+    "amountHint": "Set a competitive price. The task budget is ¥{budget} — bidding within ±30% is recommended.",
+    "durationLabel": "Delivery Time (days)",
+    "durationHint": "How many days do you need to complete this task?",
+    "proposalLabel": "Proposal",
+    "proposalHint": "Describe your approach, relevant experience, and why you're the best fit. Be specific — employers value detail.",
+    "proposalPlaceholder": "Tell the employer about:\n\n1. Your understanding of the requirements\n2. Your proposed approach & deliverables\n3. Relevant experience & portfolio links\n4. Timeline breakdown\n5. Any questions or clarifications",
+    "depositInfo": "Bid Deposit Required",
+    "depositDesc": "A 5% bid deposit of your quoted amount will be frozen upon submission. Refundable if not selected.",
+    "depositFreeze": "How deposits protect both sides",
+    "depositFreezeDesc": "Bid deposits prevent spam bids and ensure commitment. The employer also funds Escrow in full before work begins.",
+    "profilePreview": "Bid will be shown with your profile",
+    "agreement": "I confirm that I have read the task requirements and can deliver within the stated timeline. I understand the bid deposit terms.",
+    "submit": "Place Bid — Freeze ¥{deposit} Deposit",
+    "fillRequired": "Fill in all required fields",
+    "submitNote": "By submitting, you agree that ¥{deposit} will be frozen from your available balance as a bid guarantee."
+  },
+  "pricing": {
+    "hero": {
+      "title": "Simple, Transparent Pricing",
+      "subtitle": "Employers never pay platform fees. Freelancers pay a competitive commission based on membership tier."
+    },
+    "popular": "Most Popular",
+    "plans": {
+      "employer": {
+        "name": "Employer",
+        "price": "Free",
+        "period": "forever",
+        "desc": "Post tasks and hire talent with zero platform fees.",
+        "cta": "Get Started",
+        "features": {
+          "count": "6",
+          "0": "Unlimited task posting",
+          "1": "Access to 50,000+ freelancers",
+          "2": "Escrow payment protection",
+          "3": "Milestone-based releases",
+          "4": "Built-in messaging",
+          "5": "Dispute resolution"
+        }
+      },
+      "basic": {
+        "name": "Freelancer Basic",
+        "price": "5%",
+        "period": "commission",
+        "desc": "Start freelancing with access to all task categories.",
+        "cta": "Start Free",
+        "features": {
+          "count": "5",
+          "0": "Browse & bid on tasks",
+          "1": "Standard profile visibility",
+          "2": "Escrow payment protection",
+          "3": "Basic support",
+          "4": "Bid up to ¥5,000 per task"
+        }
+      },
+      "vip": {
+        "name": "Freelancer VIP",
+        "price": "3%",
+        "period": "commission",
+        "desc": "Reduced fees, higher bid limits, priority placement.",
+        "cta": "Upgrade to VIP",
+        "features": {
+          "count": "7",
+          "0": "Everything in Basic",
+          "1": "Reduced 3% commission",
+          "2": "Bid up to ¥50,000 per task",
+          "3": "Priority search ranking",
+          "4": "Advanced analytics",
+          "5": "Priority support",
+          "6": "Featured profile badge"
+        }
+      },
+      "svip": {
+        "name": "Freelancer SVIP",
+        "price": "1.5%",
+        "period": "commission",
+        "desc": "Top tier for professional freelancers and agencies.",
+        "cta": "Upgrade to SVIP",
+        "features": {
+          "count": "8",
+          "0": "Everything in VIP",
+          "1": "Lowest 1.5% commission",
+          "2": "Unlimited bid amount",
+          "3": "Top search placement",
+          "4": "Dedicated account manager",
+          "5": "Early access to new features",
+          "6": "Custom portfolio page",
+          "7": "API access"
+        }
+      }
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "q0": "Do employers pay any fees?",
+      "a0": "No. Employers never pay platform fees or commissions. Posting tasks, receiving bids, and hiring freelancers is completely free.",
+      "q1": "How is commission calculated?",
+      "a1": "Commission is calculated on the task budget. For example, on a ¥10,000 task with VIP membership (3%), the freelancer pays ¥300 in commission.",
+      "q2": "Can I change my membership tier?",
+      "a2": "Yes, you can upgrade or downgrade at any time from your Dashboard → Membership page. Upgrades take effect immediately.",
+      "q3": "Is there a free trial for VIP/SVIP?",
+      "a3": "New freelancers get VIP benefits for their first 10 completed tasks with no extra charge."
+    }
+  }
+}

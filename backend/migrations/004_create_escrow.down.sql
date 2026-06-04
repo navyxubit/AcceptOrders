@@ -1,0 +1,2 @@
+DROP TABLE IF EXISTS escrow_stages;
+DROP TABLE IF EXISTS escrows;

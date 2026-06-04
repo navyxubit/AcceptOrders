@@ -1,0 +1,475 @@
+{
+  "common": {
+    "siteName": "AcceptOrders",
+    "tagline": "全球智慧，随需连接",
+    "loading": "加载中...",
+    "error": "出错了",
+    "retry": "重试",
+    "save": "保存",
+    "cancel": "取消",
+    "confirm": "确认",
+    "search": "搜索",
+    "viewAll": "查看全部",
+    "previous": "上一页",
+    "next": "下一页",
+    "noResults": "暂无结果",
+    "required": "必填"
+  },
+  "nav": {
+    "findTasks": "找任务",
+    "findFreelancers": "找威客",
+    "howItWorks": "运作方式",
+    "search": "搜索",
+    "logIn": "登录",
+    "signUp": "注册",
+    "dashboard": "控制台",
+    "messages": "消息",
+    "settings": "设置",
+    "logout": "退出登录"
+  },
+  "footer": {
+    "description": "全球智慧，随需连接。跨境自由职业市场，安全 Escrow 支付保障。",
+    "platform": "平台",
+    "resources": "资源",
+    "legal": "法律",
+    "helpCenter": "帮助中心",
+    "blog": "博客",
+    "apiDocs": "API 文档",
+    "community": "社区",
+    "terms": "服务条款",
+    "privacy": "隐私政策",
+    "cookies": "Cookie 政策",
+    "gdpr": "GDPR",
+    "copyright": "© {year} AcceptOrders. 保留所有权利。"
+  },
+  "home": {
+    "hero": {
+      "title": "全球人才",
+      "subtitle": "随需连接",
+      "description": "连接全球技能自由职业者。安全 Escrow 支付、10 大类目、3 种灵活任务模式。",
+      "searchPlaceholder": "试试搜索「LOGO设计」或「APP开发」...",
+      "popular": "热门搜索：",
+      "stats": {
+        "freelancers": "威客",
+        "employers": "雇主",
+        "gmv": "月交易额",
+        "satisfaction": "满意度"
+      }
+    },
+    "categories": {
+      "title": "10 大类目",
+      "subtitle": "从设计到 AI——为每个项目找到合适的人才"
+    },
+    "featuredTasks": {
+      "title": "精选任务",
+      "subtitle": "高价值项目，等待合适的人才"
+    },
+    "howItWorks": {
+      "title": "Escrow 如何保护你",
+      "subtitle": "4 步安全交易"
+    },
+    "trust": {
+      "title": "安全与信任为基石",
+      "subtitle": "您的资金和数据在每个环节都受到保护"
+    },
+    "cta": {
+      "title": "准备好开始了吗？",
+      "subtitle": "加入 50,000+ 威客和 10,000+ 雇主，在全球最值得信赖的跨境市场。",
+      "freelancer": "开始接单",
+      "employer": "发布任务"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "欢迎回来",
+      "subtitle": "登录您的 AcceptOrders 账户",
+      "emailLabel": "邮箱地址",
+      "emailPlaceholder": "you@example.com",
+      "passwordLabel": "密码",
+      "passwordPlaceholder": "输入密码",
+      "forgotPassword": "忘记密码？",
+      "rememberMe": "记住我",
+      "use2FA": "使用二次验证 →",
+      "submit": "登录",
+      "noAccount": "还没有账户？",
+      "signUp": "免费注册",
+      "orContinueWith": "或使用邮箱登录",
+      "securityNote": "TLS 1.3 加密保护。我们不会分享您的凭据。"
+    },
+    "register": {
+      "title": "创建账户",
+      "subtitle": "加入全球 50,000+ 威客和 10,000+ 雇主",
+      "step1": "第一步 — 选择角色",
+      "step2": "第二步 — 创建账户",
+      "freelancer": {
+        "title": "我是威客",
+        "subtitle": "找活干，赚收入",
+        "desc": "浏览任务、提交投标，通过 Escrow 获得安全报酬。",
+        "benefit1": "访问 10+ 大类的任务",
+        "benefit2": "Escrow 支付保护",
+        "benefit3": "积累信誉，提升等级"
+      },
+      "employer": {
+        "title": "我是雇主",
+        "subtitle": "雇佣人才，完成工作",
+        "desc": "发布任务、接收投标，雇佣全球技能自由职业者。",
+        "benefit1": "50,000+ 技能威客",
+        "benefit2": "里程碑 Escrow 释放",
+        "benefit3": "免费发单 — 雇主零费用"
+      },
+      "emailLabel": "邮箱地址",
+      "passwordLabel": "密码",
+      "passwordPlaceholder": "创建强密码",
+      "confirmLabel": "确认密码",
+      "confirmPlaceholder": "再次输入密码",
+      "passwordMismatch": "两次密码不一致",
+      "passwordRule1": "至少 8 个字符",
+      "passwordRule2": "包含一个大写字母",
+      "passwordRule3": "包含一个小写字母",
+      "passwordRule4": "包含一个数字",
+      "agreeTerms": "我同意服务条款、隐私政策和 Cookie 政策。",
+      "submitEmployer": "创建雇主账户",
+      "submitFreelancer": "创建威客账户",
+      "haveAccount": "已有账户？",
+      "logIn": "登录",
+      "orSignUpWith": "或使用邮箱注册"
+    }
+  },
+  "tasks": {
+    "title": "找任务",
+    "subtitle": "{count} 个开放任务，覆盖 10 大类目",
+    "searchPlaceholder": "搜索任务...",
+    "sort": {
+      "newest": "最新发布",
+      "highestBudget": "最高预算",
+      "mostBids": "最多投标",
+      "endingSoon": "即将截止"
+    },
+    "filters": "筛选",
+    "categories": "类目",
+    "budgetRange": "预算范围",
+    "taskType": "任务类型",
+    "open": "开放中",
+    "inProgress": "进行中",
+    "completed": "已完成",
+    "bids": "投标",
+    "budget": "预算",
+    "deadline": "截止",
+    "backToTasks": "返回任务列表",
+    "taskDetails": "任务详情",
+    "aboutEmployer": "关于雇主",
+    "memberSince": "{year} 年加入",
+    "tasksPosted": "已发布任务",
+    "hireRate": "雇佣率",
+    "escrowStatus": "Escrow 状态",
+    "bidsSection": "投标 ({count})",
+    "selectBid": "选择此投标",
+    "placeBid": "提交投标 — 冻结 ¥{deposit} 保证金",
+    "depositNote": "{percent}% 投标保证金 (¥{amount}) 将被冻结，直至投标被接受或失败"
+  },
+  "freelancers": {
+    "title": "找威客",
+    "subtitle": "{count} 位优秀威客，覆盖 15+ 技能",
+    "searchPlaceholder": "搜索威客...",
+    "skills": "技能",
+    "level": "威客等级",
+    "hourlyRate": "时薪",
+    "availability": "可用状态",
+    "availableNow": "当前可接单",
+    "available": "可接单",
+    "busy": "繁忙",
+    "tasks": "个任务",
+    "backToFreelancers": "返回威客列表",
+    "contact": "联系 {name}",
+    "invite": "邀请加入任务",
+    "portfolio": "作品集",
+    "reviews": "评价 ({count})",
+    "guarantees": "三保证",
+    "responseTime": "响应时间",
+    "lastActive": "最近活跃",
+    "closeRate": "成交率",
+    "onTimeDelivery": "按时交付率",
+    "repeatHireRate": "复雇率"
+  },
+  "dashboard": {
+    "title": "控制台",
+    "welcomeBack": "欢迎回来，{name}",
+    "freelancerView": "威客视图",
+    "employerView": "雇主视图",
+    "postTask": "发布新任务",
+    "browseTasks": "浏览并投标",
+    "myTasks": "我的任务",
+    "myBids": "我的投标",
+    "quickActions": "快捷操作",
+    "reviewBids": "查看投标",
+    "paymentHistory": "支付记录",
+    "manageGuarantees": "管理保证金",
+    "withdrawEarnings": "提现收入",
+    "membership": "会员与等级",
+    "notifications": "通知",
+    "stats": {
+      "activeTasks": "进行中任务",
+      "totalSpent": "总支出",
+      "hiresMade": "已雇佣",
+      "avgRating": "平均评分",
+      "activeBids": "进行中投标",
+      "earnings": "收入",
+      "completed": "已完成",
+      "rating": "评分"
+    },
+    "bidStatus": {
+      "pending": "待定",
+      "accepted": "已中标",
+      "rejected": "未选中"
+    }
+  },
+  "howItWorks": {
+    "hero": {
+      "title": "Escrow 如何保护",
+      "subtitle": "每笔交易",
+      "description": "安全、透明、公平 — 我们的 4 步 Escrow 流程确保雇主和威客都能放心交易。"
+    },
+    "forEmployers": "雇主视角",
+    "sectionTitle": "发布、充值、审核、释放",
+    "step1": {
+      "title": "发布任务",
+      "for": "雇主操作",
+      "desc": "描述您的项目需求，设定预算和截止日期。从 10 个类目中选择。",
+      "details": [
+        "选择最适合工作的类目和子类目",
+        "在投标、计件、雇佣三种模式中选择",
+        "设定合理预算 — AI 会根据类似任务给出建议",
+        "上传参考文件、草图或示例以明确期望"
+      ]
+    },
+    "step2": {
+      "title": "接收并选择投标",
+      "for": "雇主操作",
+      "desc": "来自全球的技能自由职业者提交方案。比较经验、评分、作品集和价格。",
+      "details": [
+        "查看威客资料：等级、信誉分、完成数",
+        "使用对比工具并排比较投标",
+        "通过内置 IM 与威客沟通澄清需求",
+        "选择最佳投标 — 威客支付小额投标保证金"
+      ]
+    },
+    "step3": {
+      "title": "Escrow 托管资金",
+      "for": "雇主操作",
+      "desc": "将任务全额存入安全的 Escrow 系统。资金在您确认工作完成前锁定。",
+      "details": [
+        "您的付款存放在隔离账户中（非平台运营资金）",
+        "使用默认的 4321 里程碑释放或自定义拆分比例",
+        "威客仅在 Escrow 确认后才开始工作",
+        "通过可视化 Escrow 仪表盘追踪释放进度"
+      ]
+    },
+    "step4": {
+      "title": "审核并释放",
+      "for": "雇主操作",
+      "desc": "检查交付成果。批准后释放资金，或要求修改。不满意时仲裁团队公平调解。",
+      "details": [
+        "验收截止后自动释放付款",
+        "按里程碑部分释放 — 按交付进度付款",
+        "5 个工作日内基于证据的纠纷解决",
+        "评价您的威客 — 评价为整个社区建立信任"
+      ]
+    },
+    "forFreelancers": "威客视角",
+    "freelancerTitle": "找工作，获报酬，发展事业",
+    "freelancerSubtitle": "AcceptOrders 专为威客成功而建 — 从安全支付到信誉积累。",
+    "browse": "浏览与投标",
+    "browseDesc": "按类目、预算或关键词搜索任务。提交包含价格、时间和方案的投标。",
+    "escrow": "Escrow 保护",
+    "escrowDesc": "雇主资金在工作开始前锁定于 Escrow。每个获批准的里程碑都能获得报酬 — 保证。",
+    "payout": "快速提现",
+    "payoutDesc": "雇主批准里程碑后，资金即时到账。支持银行卡、支付宝或 PayPal 提现。",
+    "reputation": "积累信誉",
+    "reputationDesc": "完成任务，获得五星好评，从 0 级升至 9 级，享受递增的权益和曝光。",
+    "escrowFlow": "Escrow 流程一览",
+    "escrowFlowSubtitle": "每笔付款都遵循此安全路径",
+    "employer": "雇主",
+    "fundsEscrow": "托管资金",
+    "deposit": "存入",
+    "escrow": "Escrow",
+    "fundsHeld": "资金托管中",
+    "milestone": "里程碑",
+    "freelancer": "威客",
+    "getsPaid": "获取报酬",
+    "avgHoldTime": "平均托管时长",
+    "avgHoldTimeDesc": "资金通常在存入后 10 天内释放",
+    "disputeRate": "纠纷率",
+    "disputeRateDesc": "仅 3% 的 Escrow 交易进入仲裁",
+    "resolutionTime": "解决时间",
+    "resolutionTimeDesc": "仲裁在 5 个工作日内解决",
+    "faq": "常见问题",
+    "faq1": {
+      "q": "如果威客没有交付怎么办？",
+      "a": "您的资金安全保留在 Escrow 中。您可以取消任务并获得全额退款，或提交纠纷由仲裁团队审核。"
+    },
+    "faq2": {
+      "q": "雇主需要支付费用吗？",
+      "a": "不需要。雇主永不支付平台费用。平台收入来自威客佣金（基于会员等级）。"
+    },
+    "faq3": {
+      "q": "4321 Escrow 释放模式如何运作？",
+      "a": "默认分 4 阶段释放：初稿后 40%、修改后 30%、最终交付后 20%、3 天验收窗口后 10%。"
+    },
+    "faq4": {
+      "q": "支持哪些货币和支付方式？",
+      "a": "国内交易支持人民币 (¥)，国际订单支持美元 ($)。支持支付宝、微信支付、PayPal 和银行转账。"
+    },
+    "faq5": {
+      "q": "纠纷如何解决？",
+      "a": "双方提交证据。独立仲裁员在 5 个工作日内审核。裁决结果为最终决定。"
+    },
+    "cta": {
+      "title": "准备好开始了吗？",
+      "subtitle": "加入 50,000+ 威客和 10,000+ 雇主，在全球最值得信赖的跨境市场。",
+      "freelancer": "开始接单",
+      "employer": "发布任务"
+    }
+  },
+  "taskNew": {
+    "title": "发布新任务",
+    "subtitle": "描述您的项目，获取优秀威客的投标",
+    "step1": "基本信息",
+    "step2": "需求详情",
+    "step3": "预算与时间",
+    "step4": "审核发布",
+    "titleLabel": "任务标题",
+    "titlePlaceholder": "例如：现代电商 LOGO 设计与品牌规范",
+    "categoryLabel": "类目",
+    "subcategoryLabel": "子类目",
+    "orderTypeLabel": "订单类型",
+    "orderTypeNote": "国内单仅中国用户可见；国际单全球用户可见。",
+    "descriptionLabel": "任务描述",
+    "descriptionPlaceholder": "详细描述您的项目需求...",
+    "skillsLabel": "所需技能",
+    "tagsLabel": "标签",
+    "tagsPlaceholder": "输入标签后按回车",
+    "ndaLabel": "要求签署 NDA",
+    "ndaDesc": "威客须签署保密协议后才能查看完整详情。",
+    "modeLabel": "任务模式",
+    "budgetLabel": "预算 (¥)",
+    "budgetPlaceholder": "1000",
+    "deadlineLabel": "交付截止 (天)",
+    "deadlinePlaceholder": "14",
+    "releasePatternLabel": "Escrow 释放模式",
+    "customStages": "自定义阶段",
+    "stageLabel": "第 {n} 阶段",
+    "requiredLevelLabel": "威客最低等级要求",
+    "publish": "发布任务 — 免费",
+    "domestic": "国内",
+    "international": "国际",
+    "bidMode": "投标模式 — 威客竞价竞争",
+    "fixedPriceMode": "计件模式 — 批量任务按件计价",
+    "hourlyMode": "雇佣模式 — 适合长期或复杂项目"
+  },
+  "bid": {
+    "title": "提交投标",
+    "backToTask": "返回任务详情",
+    "amountLabel": "投标金额 (¥)",
+    "amountHint": "设定有竞争力的价格。任务预算为 ¥{budget} — 建议在 ±30% 范围内出价。",
+    "durationLabel": "交付时间 (天)",
+    "durationHint": "您需要多少天完成此任务？",
+    "proposalLabel": "投标方案",
+    "proposalHint": "描述您的方法、相关经验和为什么您是最佳人选。具体详细 — 雇主看重细节。",
+    "proposalPlaceholder": "向雇主说明：\n\n1. 您对需求的理解\n2. 您提出的方案和交付物\n3. 相关经验和作品集链接\n4. 时间安排\n5. 任何问题或澄清",
+    "depositInfo": "需要投标保证金",
+    "depositDesc": "提交时将冻结投标金额 5% 的保证金。如未被选中，全额退还。",
+    "depositFreeze": "保证金如何保护双方",
+    "depositFreezeDesc": "投标保证金防止垃圾投标并确保承诺。雇主也会在工作开始前全额托管资金。",
+    "profilePreview": "投标将附带您的个人资料显示",
+    "agreement": "我确认已阅读任务需求，能够在规定时间内交付。我理解投标保证金条款。",
+    "submit": "提交投标 — 冻结 ¥{deposit} 保证金",
+    "fillRequired": "请填写所有必填项",
+    "submitNote": "提交即表示您同意从可用余额中冻结 ¥{deposit} 作为投标担保。"
+  },
+  "pricing": {
+    "hero": {
+      "title": "简洁透明的定价",
+      "subtitle": "雇主永不支付平台费用。威客按会员等级支付有竞争力的佣金。"
+    },
+    "popular": "最受欢迎",
+    "plans": {
+      "employer": {
+        "name": "雇主",
+        "price": "免费",
+        "period": "永久",
+        "desc": "发布任务、雇佣人才，零平台费用。",
+        "cta": "立即开始",
+        "features": {
+          "count": "6",
+          "0": "无限发布任务",
+          "1": "访问 50,000+ 威客",
+          "2": "Escrow 支付保护",
+          "3": "里程碑式释放",
+          "4": "内置即时通讯",
+          "5": "纠纷解决"
+        }
+      },
+      "basic": {
+        "name": "威客基础版",
+        "price": "5%",
+        "period": "佣金",
+        "desc": "开始接单，访问所有任务类目。",
+        "cta": "免费开始",
+        "features": {
+          "count": "5",
+          "0": "浏览并投标任务",
+          "1": "标准个人资料展示",
+          "2": "Escrow 支付保护",
+          "3": "基础客服支持",
+          "4": "每单最高投标 ¥5,000"
+        }
+      },
+      "vip": {
+        "name": "威客 VIP",
+        "price": "3%",
+        "period": "佣金",
+        "desc": "更低费率，更高投标限额，优先展示。",
+        "cta": "升级至 VIP",
+        "features": {
+          "count": "7",
+          "0": "包含基础版全部权益",
+          "1": "佣金降至 3%",
+          "2": "每单最高投标 ¥50,000",
+          "3": "搜索排名优先",
+          "4": "高级数据分析",
+          "5": "优先客服支持",
+          "6": "精选个人资料徽章"
+        }
+      },
+      "svip": {
+        "name": "威客 SVIP",
+        "price": "1.5%",
+        "period": "佣金",
+        "desc": "顶级方案，适合专业自由职业者和工作室。",
+        "cta": "升级至 SVIP",
+        "features": {
+          "count": "8",
+          "0": "包含 VIP 全部权益",
+          "1": "最低 1.5% 佣金",
+          "2": "无限投标金额",
+          "3": "搜索置顶展示",
+          "4": "专属客户经理",
+          "5": "新功能优先体验",
+          "6": "自定义作品集页面",
+          "7": "API 访问权限"
+        }
+      }
+    },
+    "faq": {
+      "title": "常见问题",
+      "q0": "雇主需要支付费用吗？",
+      "a0": "不需要。雇主永不支付平台费用或佣金。发布任务、接收投标和雇佣威客完全免费。",
+      "q1": "佣金如何计算？",
+      "a1": "佣金按任务预算计算。例如，¥10,000 的任务使用 VIP 会员（3%），威客需支付 ¥300 佣金。",
+      "q2": "可以更改会员等级吗？",
+      "a2": "可以，随时在控制台 → 会员页面升级或降级。升级立即生效。",
+      "q3": "VIP/SVIP 有免费试用吗？",
+      "a3": "新威客前 10 个完成任务自动享受 VIP 权益，无需额外付费。"
+    }
+  }
+}

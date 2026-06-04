@@ -1,27 +1,33 @@
-import Link from "next/link";
+"use client";
 
-const footerLinks = {
-  Platform: [
-    { label: "Find Tasks", href: "/tasks" },
-    { label: "Find Freelancers", href: "/freelancers" },
-    { label: "How It Works", href: "/how-it-works" },
-    { label: "Pricing", href: "/pricing" },
-  ],
-  Resources: [
-    { label: "Help Center", href: "/help" },
-    { label: "Blog", href: "/blog" },
-    { label: "API Docs", href: "/api-docs" },
-    { label: "Community", href: "/community" },
-  ],
-  Legal: [
-    { label: "Terms of Service", href: "/terms" },
-    { label: "Privacy Policy", href: "/privacy" },
-    { label: "Cookie Policy", href: "/cookies" },
-    { label: "GDPR", href: "/gdpr" },
-  ],
-};
+import Link from "next/link";
+import { useTranslations } from "next-intl";
 
 export default function Footer() {
+  const t = useTranslations("footer");
+  const tn = useTranslations("nav");
+
+  const footerLinks: Record<string, { label: string; href: string }[]> = {
+    [t("platform")]: [
+      { label: tn("findTasks"), href: "/tasks" },
+      { label: tn("findFreelancers"), href: "/freelancers" },
+      { label: tn("howItWorks"), href: "/how-it-works" },
+      { label: "Pricing", href: "/pricing" },
+    ],
+    [t("resources")]: [
+      { label: t("helpCenter"), href: "/help" },
+      { label: t("blog"), href: "/blog" },
+      { label: t("apiDocs"), href: "/api-docs" },
+      { label: t("community"), href: "/community" },
+    ],
+    [t("legal")]: [
+      { label: t("terms"), href: "/terms" },
+      { label: t("privacy"), href: "/privacy" },
+      { label: t("cookies"), href: "/cookies" },
+      { label: t("gdpr"), href: "/gdpr" },
+    ],
+  };
+
   return (
     <footer className="bg-slate-900 text-slate-300 mt-auto">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
@@ -49,8 +55,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-sm text-slate-400 leading-relaxed">
-              Global talent, on demand. Cross-border freelancing marketplace
-              with secure Escrow payments.
+              {t("description")}
             </p>
           </div>
 
@@ -78,18 +83,8 @@ export default function Footer() {
 
         <div className="mt-12 pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-sm text-slate-500">
-            &copy; {new Date().getFullYear()} AcceptOrders. All rights
-            reserved.
+            {t("copyright", { year: new Date().getFullYear() })}
           </p>
-          <div className="flex items-center gap-6">
-            <select className="text-sm bg-slate-800 text-slate-300 border border-slate-700 rounded px-3 py-1.5 focus:outline-none focus:ring-2 focus:ring-primary/40 cursor-pointer">
-              <option value="en">English</option>
-              <option value="zh-CN">简体中文</option>
-              <option value="zh-TW">繁體中文</option>
-              <option value="ja">日本語</option>
-              <option value="ko">한국어</option>
-            </select>
-          </div>
         </div>
       </div>
     </footer>
